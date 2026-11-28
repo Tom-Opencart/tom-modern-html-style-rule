@@ -287,9 +287,12 @@ textarea {
     color: var(--tm-muted);
 }
 
+/* flex-wrap: without it the nav cannot shrink below its single-line
+   width and pushes the whole page past a 320px viewport. */
 .site-nav {
     display: flex;
     align-items: center;
+    flex-wrap: wrap;
     gap: 20px;
 }
 
