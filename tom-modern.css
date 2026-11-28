@@ -8,9 +8,9 @@
    Usage:
      <link rel="stylesheet" href="tom-modern.css">
    
-   Fonts (load separately):
-     Geist Sans: https://cdn.jsdelivr.net/npm/geist@1.3.1/dist/fonts/geist-sans/style.css
-     Geist Mono: https://cdn.jsdelivr.net/npm/geist@1.3.1/dist/fonts/geist-mono/style.css
+   Fonts (load separately) — Google Fonts serves the families as
+   "Geist" and "Geist Mono":
+     https://fonts.googleapis.com/css2?family=Geist:wght@100..900&family=Geist+Mono:wght@100..900&display=swap
    ============================================================ */
 
 /* ============================================================
@@ -36,7 +36,7 @@
     --tm-shadow-code: 0 28px 90px rgba(22, 22, 22, 0.14);
 
     /* ---- Typography ---- */
-    --tm-font-sans: 'Geist Sans', system-ui, -apple-system, sans-serif;
+    --tm-font-sans: 'Geist', 'Geist Sans', system-ui, -apple-system, sans-serif;
     --tm-font-mono: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
 
     /* ---- Layout ---- */
@@ -292,7 +292,9 @@ textarea {
     gap: 20px;
 }
 
-.site-nav a {
+/* Excludes .nav-cta: ".site-nav a" (0,1,1) would otherwise outrank
+   ".nav-cta" (0,1,0) and repaint the CTA's white text dark. */
+.site-nav a:not(.nav-cta) {
     text-decoration: none;
     font-size: 0.94rem;
     color: var(--tm-text-secondary);
@@ -414,6 +416,7 @@ textarea {
 .trust-platforms {
     display: flex;
     align-items: center;
+    flex-wrap: wrap;
     gap: 16px;
 }
 
@@ -429,6 +432,7 @@ textarea {
 .trust-platforms ul {
     list-style: none;
     display: flex;
+    flex-wrap: wrap;
     gap: 12px;
 }
 
@@ -1556,7 +1560,21 @@ textarea {
 .token-punctuation { color: #aab2bf; }
 
 /* ============================================================
-   27. RESPONSIVE
+   27. GRID ITEM MINIMUM SIZE
+   Grid items default to min-width: auto, so a child with
+   min-width: max-content (code windows, long mono strings)
+   keeps its column from shrinking and pushes the page wider
+   than the viewport. These grids can hold such children.
+   ============================================================ */
+
+.hero-grid > *,
+.contact-grid > *,
+.workflow-grid > * {
+    min-width: 0;
+}
+
+/* ============================================================
+   28. RESPONSIVE
    ============================================================ */
 
 @media (max-width: 980px) {

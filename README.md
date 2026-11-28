@@ -17,8 +17,7 @@ Current trigger word:
 
 ```html
 <!-- Step 1: Load fonts -->
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/geist@1.3.1/dist/fonts/geist-sans/style.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/geist@1.3.1/dist/fonts/geist-mono/style.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&amp;family=Geist+Mono:wght@100..900&amp;display=swap">
 
 <!-- Step 2: Load design system -->
 <link rel="stylesheet" href="tom-modern.css">
@@ -84,7 +83,7 @@ Current trigger word:
     --tm-accent: #ff5a00;        /* Accent (vermillion) */
     --tm-shadow-hard: 8px 8px 0 rgba(150, 150, 150, 0.12);
     --tm-shadow-soft: 4px 4px 0 rgba(150, 150, 150, 0.1);
-    --tm-font-sans: 'Geist Sans', system-ui, sans-serif;
+    --tm-font-sans: 'Geist', 'Geist Sans', system-ui, sans-serif;
     --tm-font-mono: 'Geist Mono', ui-monospace, monospace;
 }
 ```
@@ -181,5 +180,5 @@ When an AI agent needs to create a page in Tom Modern Design:
 6. **Use CSS variables**: Never hardcode colors — use `var(--tm-accent)` etc.
 7. **Sharp corners**: Never add border-radius — the design is 0px corners
 8. **Neutral background**: Use `#fafafa` — never beige/cream
-9. **Geist font**: Use `'Geist Sans'` for body, `'Geist Mono'` for labels/code
+9. **Geist font**: Use `'Geist'` for body, `'Geist Mono'` for labels/code
 10. **Hard shadows**: Use `var(--tm-shadow-hard)` for hover effects

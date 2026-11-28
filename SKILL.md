@@ -34,8 +34,7 @@ This trigger can be changed later.
 
 ```html
 <!-- Load fonts -->
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/geist@1.3.1/dist/fonts/geist-sans/style.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/geist@1.3.1/dist/fonts/geist-mono/style.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&amp;family=Geist+Mono:wght@100..900&amp;display=swap">
 
 <!-- Load design system -->
 <link rel="stylesheet" href="tom-modern.css">
