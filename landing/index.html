@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tom Modern Design — an HTML style rule for AI agents</title>
+    <meta name="description" content="A written style rule, one CSS file and nineteen section templates for agents that build HTML: neutral ground, one accent, zero corners.">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&amp;family=Geist+Mono:wght@100..900&amp;display=swap">
+    <link rel="stylesheet" href="tom-modern.css">
+    <style>
+        /* Page-level glue only — the design system itself is untouched. */
+        [id] { scroll-margin-top: 100px; }
+        .cta-card .tm-code-window { margin-bottom: 18px; }
+        @media (max-width: 880px) {
+            .site-nav a:not(.nav-cta) { display: none; }
+        }
+        @media (max-width: 560px) {
+            .site-nav .nav-cta { padding: 12px 16px; font-size: 12px; letter-spacing: 0.06em; }
+            .brand-copy small { display: none; }
+        }
+    </style>
+</head>
+<body id="top">
+
+    <header class="site-header">
+        <div class="container header-bar">
+            <a class="brand" href="#top">
+                <span class="brand-mark" aria-hidden="true"></span>
+                <span class="brand-copy">
+                    <strong>Tom Modern</strong>
+                    <small>html style rule · v2</small>
+                </span>
+            </a>
+            <nav class="site-nav">
+                <a href="#system">System</a>
+                <a href="#templates">Templates</a>
+                <a href="#workflow">Workflow</a>
+                <a href="#pricing">Pricing</a>
+                <a href="#faq">FAQ</a>
+                <a class="nav-cta" href="https://github.com/Tom-Opencart/tom-modern-html-style-rule" target="_blank" rel="noopener">Get the rule</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- HERO — templates/hero.html, visual rebuilt from readout-strip + code-window -->
+        <section class="section hero" id="hero">
+            <div class="container hero-grid">
+                <div>
+                    <p class="eyebrow">Editorial · technical · MIT</p>
+                    <h1>Landing pages that don't look <span class="title-highlight">generated</span></h1>
+                    <p class="hero-lead">A written style rule, one CSS file and nineteen section templates. Hand them to an agent and every page comes back on the same grid — neutral ground, one accent, zero corners.</p>
+
+                    <div class="hero-actions">
+                        <a class="button button-primary" href="https://github.com/Tom-Opencart/tom-modern-html-style-rule" target="_blank" rel="noopener">Get the rule</a>
+                        <a class="button button-secondary" href="#components">See the blocks</a>
+                    </div>
+
+                    <ul class="hero-notes">
+                        <li>19 templates</li>
+                        <li>1 CSS file</li>
+                        <li>0 dependencies</li>
+                        <li>MIT licensed</li>
+                    </ul>
+                </div>
+
+                <div class="hero-panel">
+                    <div class="panel">
+                        <div class="readout-strip">
+                            <div class="readout-tile">
+                                <div class="readout-tile__label">Rule</div>
+                                <div class="readout-tile__value">editorial + technical</div>
+                            </div>
+                            <div class="readout-tile">
+                                <div class="readout-tile__label">Corners</div>
+                                <div class="readout-tile__value">0px, everywhere</div>
+                            </div>
+                            <div class="readout-tile">
+                                <div class="readout-tile__label">Accent</div>
+                                <div class="readout-tile__value">#ff5a00, once</div>
+                            </div>
+                        </div>
+
+                        <div class="tm-code-window">
+                            <div class="tm-code-header">
+                                <span class="tm-code-dots" aria-hidden="true">
+                                    <span></span><span></span><span></span>
+                                </span>
+                                <span class="tm-code-title">tom-modern.css</span>
+                            </div>
+                            <div class="tm-code-body">
+<pre><code><span class="token-comment">&lt;!-- link the system, nothing to install --&gt;</span>
+<span class="token-punctuation">&lt;</span><span class="token-keyword">link</span> <span class="token-property">rel</span><span class="token-punctuation">=</span><span class="token-string">"stylesheet"</span> <span class="token-property">href</span><span class="token-punctuation">=</span><span class="token-string">"tom-modern.css"</span><span class="token-punctuation">&gt;</span>
+
+<span class="token-keyword">:root</span> <span class="token-punctuation">{</span>
+  <span class="token-property">--tm-radius</span><span class="token-punctuation">:</span> <span class="token-number">0px</span><span class="token-punctuation">;</span>
+  <span class="token-property">--tm-accent</span><span class="token-punctuation">:</span> <span class="token-number">#ff5a00</span><span class="token-punctuation">;</span>
+  <span class="token-property">--tm-shadow-hard</span><span class="token-punctuation">:</span> <span class="token-number">8px 8px 0</span><span class="token-punctuation">;</span>
+<span class="token-punctuation">}</span></code></pre>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TRUST BAND -->
+        <section class="trust-band">
+            <div class="container trust-grid">
+                <div class="trust-metrics">
+                    <article><strong>19</strong><span>templates</span></article>
+                    <article><strong>0</strong><span>dependencies</span></article>
+                    <article><strong>0px</strong><span>border-radius</span></article>
+                    <article><strong>MIT</strong><span>license</span></article>
+                </div>
+                <div class="trust-platforms">
+                    <span>Built for</span>
+                    <ul>
+                        <li>HTML</li>
+                        <li>CSS</li>
+                        <li>Vanilla JS</li>
+                        <li>OpenCart</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- SYSTEM — definition-grid -->
+        <section class="section" id="system">
+            <div class="container">
+                <div class="section-head">
+                    <p class="eyebrow">The rule</p>
+                    <h2>A written rule, not a <span class="title-highlight">mood</span></h2>
+                    <p>The style file pins down what "modern" means here: structure, neutral ground, a single accent, and type that carries the page. An agent reads it and stops improvising.</p>
+                </div>
+
+                <div class="definition-grid">
+                    <div class="definition-list frame">
+                        <article>
+                            <h3>Structure over decoration</h3>
+                            <p>Split compositions, framed sections and a deliberate rhythm. No centered hero, no blob filler, no gradient defaults standing in for a layout.</p>
+                        </article>
+                        <article>
+                            <h3>Type does the work</h3>
+                            <p>Geist for body, Geist Mono for labels, metadata and code. Micro-headings at 12px, uppercase, 0.14em tracking, always doing a job.</p>
+                        </article>
+                        <article>
+                            <h3>One accent, used once</h3>
+                            <p>Vermillion marks a single word per headline. Everything else lives on neutral greys with strong text contrast.</p>
+                        </article>
+                        <article>
+                            <h3>Neutral ground</h3>
+                            <p>#fafafa page, #ffffff surfaces, a 30px structure grid behind everything. No beige, no cream, no warm tones.</p>
+                        </article>
+                    </div>
+
+                    <aside class="definition-aside frame">
+                        <p class="eyebrow">Why it holds</p>
+                        <h3>Agents drift. Tokens don't.</h3>
+                        <p>Pointed at a rule set with tokens and templates, an agent reproduces the same family instead of inventing a new one per page. The output stays comparable between sessions, between agents, between projects.</p>
+                        <ul class="plain-list">
+                            <li>Same family across sessions</li>
+                            <li>Tokens instead of hardcoded colors</li>
+                            <li>Zero corners, zero guesswork</li>
+                            <li>Readable enough to adapt later</li>
+                        </ul>
+                    </aside>
+                </div>
+            </div>
+        </section>
+
+        <!-- TEMPLATES — feature-grid -->
+        <section class="section section-alt" id="templates">
+            <div class="container">
+                <div class="section-head">
+                    <p class="eyebrow">Templates</p>
+                    <h2>Nineteen blocks, one <span class="title-highlight">grammar</span></h2>
+                    <p>Copy a block, replace the content, keep the structure. Every block already belongs to the family, so sections survive being mixed.</p>
+                </div>
+
+                <div class="feature-grid">
+                    <article class="feature-card feature-card-wide frame">
+                        <div class="feature-meta">Opening</div>
+                        <h3>Hero and orientation</h3>
+                        <p>A split hero with a live panel instead of a stock screenshot, a trust band with real metrics, and a feature grid in two widths — wide cards carry the arguments, narrow cards carry the details.</p>
+                    </article>
+                    <article class="feature-card frame">
+                        <div class="feature-meta">Long form</div>
+                        <h3>Documentation rhythm</h3>
+                        <p>Panels, spec rows and readout tiles for specifications, changelogs and technical descriptions where density matters more than decoration.</p>
+                    </article>
+                    <article class="feature-card frame">
+                        <div class="feature-meta">Commerce</div>
+                        <h3>Pricing and answers</h3>
+                        <p>A single-plan pricing card, a comparison table and an FAQ accordion — no fake testimonial carousels, no invented star ratings.</p>
+                    </article>
+                    <article class="feature-card feature-card-wide frame">
+                        <div class="feature-meta">Premium</div>
+                        <h3>Token card and code window</h3>
+                        <p>A dark gradient key card with perforation, chips and a one-shot sheen, plus an editor window with seven syntax tokens — for the short technical values that need to read as artifacts.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- WORKFLOW — timeline + diagram -->
+        <section class="section" id="workflow">
+            <div class="container workflow-grid">
+                <div>
+                    <div class="section-head align-left">
+                        <p class="eyebrow">Workflow</p>
+                        <h2>Three steps to <span class="title-highlight">ship</span></h2>
+                        <p>No toolchain, no package manager, no framework lock-in. The rule is the process.</p>
+                    </div>
+
+                    <ol class="timeline">
+                        <li>
+                            <span>01</span>
+                            <div>
+                                <h3>Link the stylesheet</h3>
+                                <p>One link to tom-modern.css and the two Geist font stylesheets. That is the whole installation.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span>02</span>
+                            <div>
+                                <h3>Copy a block</h3>
+                                <p>Take the template you need from templates/ and keep its markup intact. Structure is the design.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span>03</span>
+                            <div>
+                                <h3>Replace the content</h3>
+                                <p>Swap the copy, keep one accent word per headline, and never hardcode a color outside the tokens.</p>
+                            </div>
+                        </li>
+                    </ol>
+                </div>
+
+                <div class="workflow-visual frame">
+                    <div class="diagram">
+                        <div class="diagram-column">
+                            <h3>Input</h3>
+                            <ul>
+                                <li>Rule file</li>
+                                <li>CSS tokens</li>
+                                <li>19 templates</li>
+                            </ul>
+                        </div>
+                        <div class="diagram-node"><span>TM</span></div>
+                        <div class="diagram-column">
+                            <h3>Output</h3>
+                            <ul>
+                                <li>Hero</li>
+                                <li>Feature grid</li>
+                                <li>Pricing</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <p class="diagram-note">Same rule in, same family out — whichever agent runs it.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- COMPONENTS — tabs -->
+        <section class="section section-alt" id="components">
+            <div class="container">
+                <div class="section-head">
+                    <p class="eyebrow">Blocks</p>
+                    <h2>What is actually in the <span class="title-highlight">box</span></h2>
+                    <p>Each block is a real file in the repository, written in the same class names this page uses.</p>
+                </div>
+
+                <div class="tab-shell frame">
+                    <div class="tab-nav" role="tablist">
+                        <button class="tab-button is-active" type="button" data-tab="tab-layout" aria-selected="true">Layout</button>
+                        <button class="tab-button" type="button" data-tab="tab-content" aria-selected="false">Content</button>
+                        <button class="tab-button" type="button" data-tab="tab-commerce" aria-selected="false">Commerce</button>
+                        <button class="tab-button" type="button" data-tab="tab-premium" aria-selected="false">Premium</button>
+                    </div>
+
+                    <div class="tab-panel is-active" id="tab-layout">
+                        <div class="mini-grid">
+                            <article><h3>Hero</h3><p>Split heading, lead, action pair and a mono notes row.</p></article>
+                            <article><h3>Trust band</h3><p>Four metrics on the left, integration chips on the right.</p></article>
+                            <article><h3>Readout strip</h3><p>Three tiles with an accent rule and a mono label.</p></article>
+                            <article><h3>Panel</h3><p>Framed content block with an accent tick and a title row.</p></article>
+                        </div>
+                    </div>
+
+                    <div class="tab-panel" id="tab-content">
+                        <div class="mini-grid">
+                            <article><h3>Feature grid</h3><p>Two columns with full-width cards for the main arguments.</p></article>
+                            <article><h3>Feature 3-column</h3><p>Icon cards for scannable capability lists.</p></article>
+                            <article><h3>Definition grid</h3><p>Definition list beside an aside panel for the "why".</p></article>
+                            <article><h3>Workflow</h3><p>Numbered timeline next to an input → process → output diagram.</p></article>
+                        </div>
+                    </div>
+
+                    <div class="tab-panel" id="tab-commerce">
+                        <div class="mini-grid">
+                            <article><h3>Pricing card</h3><p>Single plan, hard rule under the price, six inclusions, one CTA.</p></article>
+                            <article><h3>Comparison</h3><p>Row-per-claim table for alternative versus this.</p></article>
+                            <article><h3>FAQ accordion</h3><p>One open at a time, plus icon swaps to a minus.</p></article>
+                            <article><h3>Contact</h3><p>Two-column form with mono labels and focus accent.</p></article>
+                        </div>
+                    </div>
+
+                    <div class="tab-panel" id="tab-premium">
+                        <div class="mini-grid">
+                            <article><h3>Token card</h3><p>Gradient key card with perforation, chips and sheen.</p></article>
+                            <article><h3>Code window</h3><p>Editor chrome, traffic lights, seven syntax tokens.</p></article>
+                            <article><h3>Spec list</h3><p>Label and value rows for technical specifications.</p></article>
+                            <article><h3>Updates grid</h3><p>Six short cards for changelogs and release notes.</p></article>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SPEC — panel + spec list -->
+        <section class="section" id="spec">
+            <div class="container">
+                <div class="panel">
+                    <div class="panel-head">
+                        <span class="panel-tick" aria-hidden="true"></span>
+                        <h2>Design tokens</h2>
+                    </div>
+                    <div class="spec-list">
+                        <div class="spec-row">
+                            <div class="spec-label">Page background</div>
+                            <div class="spec-value"><code>#fafafa</code> with a 30px structure grid</div>
+                        </div>
+                        <div class="spec-row">
+                            <div class="spec-label">Surface</div>
+                            <div class="spec-value"><code>#ffffff</code> and <code>#f4f4f5</code> alternate</div>
+                        </div>
+                        <div class="spec-row">
+                            <div class="spec-label">Accent</div>
+                            <div class="spec-value"><code>#ff5a00</code>, one word per headline</div>
+                        </div>
+                        <div class="spec-row">
+                            <div class="spec-label">Corners</div>
+                            <div class="spec-value"><code>0px</code> — no border radius anywhere</div>
+                        </div>
+                        <div class="spec-row">
+                            <div class="spec-label">Typography</div>
+                            <div class="spec-value">Geist Sans for text, Geist Mono for labels and code</div>
+                        </div>
+                        <div class="spec-row">
+                            <div class="spec-label">Container</div>
+                            <div class="spec-value"><code>1240px</code>, collapsing at 980px and 560px</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PRICING -->
+        <section class="section section-alt" id="pricing">
+            <div class="container pricing-grid">
+                <div>
+                    <div class="section-head align-left">
+                        <p class="eyebrow">License</p>
+                        <h2>Free, and <span class="title-highlight">permanent</span></h2>
+                        <p>MIT-licensed. No account, no trial, no seat count, no telemetry. Use it for client work, internal tools and OpenCart themes.</p>
+                    </div>
+                </div>
+
+                <div class="pricing-card frame">
+                    <div class="pricing-head">
+                        <span>Tom Modern Design</span>
+                        <strong>Free</strong>
+                        <small>MIT License</small>
+                    </div>
+                    <ul class="plain-list">
+                        <li>19 section templates</li>
+                        <li>The written rule file</li>
+                        <li>Full CSS design system</li>
+                        <li>Premium token card and code window</li>
+                        <li>Responsive to 560px</li>
+                        <li>Adaptable to OpenCart</li>
+                    </ul>
+                    <a class="button button-primary button-block" href="https://github.com/Tom-Opencart/tom-modern-html-style-rule" target="_blank" rel="noopener">View on GitHub</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ -->
+        <section class="section" id="faq">
+            <div class="container faq-wrap">
+                <div class="section-head">
+                    <p class="eyebrow">FAQ</p>
+                    <h2>Frequent <span class="title-highlight">questions</span></h2>
+                </div>
+
+                <div class="faq-list">
+                    <article class="faq-item frame">
+                        <button class="faq-question" type="button" aria-expanded="false">
+                            <span>Does it work inside OpenCart?</span>
+                            <span class="faq-icon"></span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Yes. The HTML is the visual source of truth: adapt it into Twig and language files as a separate step. For admin and module screens keep the OpenCart shell and apply the style inside it rather than rebuilding the page.</p>
+                        </div>
+                    </article>
+                    <article class="faq-item frame">
+                        <button class="faq-question" type="button" aria-expanded="false">
+                            <span>Why is there no border radius?</span>
+                            <span class="faq-icon"></span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Sharp corners are the point — <code>--tm-radius: 0px</code>. Rounded cards and glow are what make a page look mass-produced, so the system removes them and leans on borders and hard offset shadows instead.</p>
+                        </div>
+                    </article>
+                    <article class="faq-item frame">
+                        <button class="faq-question" type="button" aria-expanded="false">
+                            <span>Can I change the accent color?</span>
+                            <span class="faq-icon"></span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Override <code>--tm-accent</code> on <code>:root</code> and everything follows, including the decorative tiles and bullets. Keep it to one accent — two accents break the family.</p>
+                        </div>
+                    </article>
+                    <article class="faq-item frame">
+                        <button class="faq-question" type="button" aria-expanded="false">
+                            <span>Is Geist required?</span>
+                            <span class="faq-icon"></span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>The stack falls back to system-ui and ui-monospace, so the page still works offline. Geist Sans and Geist Mono are what the tracking, weights and label sizes were tuned against, though.</p>
+                        </div>
+                    </article>
+                    <article class="faq-item frame">
+                        <button class="faq-question" type="button" aria-expanded="false">
+                            <span>Do I need JavaScript?</span>
+                            <span class="faq-icon"></span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Only for the tabs and the FAQ accordion — about twenty lines of vanilla JS. Every other block is pure CSS with no runtime.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- START -->
+        <section class="section section-alt" id="start">
+            <div class="container contact-grid">
+                <div>
+                    <p class="eyebrow">Get started</p>
+                    <h2>One link, then <span class="title-highlight">compose</span></h2>
+                    <p>Clone the repository, drop <code>tom-modern.css</code> next to your page, and build from the templates. Or point your agent at the rule file and let it build inside the family.</p>
+                    <ul class="plain-list">
+                        <li>No build step and no npm install</li>
+                        <li>No dependencies to keep patched</li>
+                        <li>MIT — commercial use allowed</li>
+                    </ul>
+                </div>
+
+                <div class="contact-card frame cta-card">
+                    <p class="eyebrow">Install</p>
+                    <div class="tm-code-window">
+                        <div class="tm-code-header">
+                            <span class="tm-code-dots" aria-hidden="true">
+                                <span></span><span></span><span></span>
+                            </span>
+                            <span class="tm-code-title">terminal</span>
+                        </div>
+                        <div class="tm-code-body">
+<pre><code><span class="token-comment"># clone the rule set</span>
+<span class="token-function">git</span> clone https<span class="token-punctuation">://</span>github.com<span class="token-punctuation">/</span>Tom-Opencart<span class="token-punctuation">/</span>tom-modern-html-style-rule</code></pre>
+                        </div>
+                    </div>
+                    <a class="button button-primary button-block" href="https://github.com/Tom-Opencart/tom-modern-html-style-rule" target="_blank" rel="noopener">Open the repository</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div>
+                <strong>Tom Modern Design</strong>
+                <p>A public HTML style rule and design system for LLMs and coding agents. Editorial structure, technical restraint, no startup template.</p>
+            </div>
+            <div>
+                <span>Repository</span>
+                <a href="https://github.com/Tom-Opencart/tom-modern-html-style-rule" target="_blank" rel="noopener">Source on GitHub</a>
+                <a href="https://github.com/Tom-Opencart/tom-modern-html-style-rule/blob/main/tom-modern-html-style-rule.md" target="_blank" rel="noopener">The written rule</a>
+                <a href="https://github.com/Tom-Opencart/tom-modern-html-style-rule/tree/main/templates" target="_blank" rel="noopener">Templates</a>
+            </div>
+            <div>
+                <span>This page</span>
+                <a href="#system">System</a>
+                <a href="#templates">Templates</a>
+                <a href="#pricing">License</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+    // Tabs
+    document.querySelectorAll('.tab-button').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+            var shell = btn.closest('.tab-shell');
+            shell.querySelectorAll('.tab-button').forEach(function (b) {
+                b.classList.remove('is-active');
+                b.setAttribute('aria-selected', 'false');
+            });
+            shell.querySelectorAll('.tab-panel').forEach(function (p) {
+                p.classList.remove('is-active');
+            });
+            btn.classList.add('is-active');
+            btn.setAttribute('aria-selected', 'true');
+            document.getElementById(btn.dataset.tab).classList.add('is-active');
+        });
+    });
+
+    // FAQ — one open at a time
+    document.querySelectorAll('.faq-question').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+            var item = btn.closest('.faq-item');
+            var isOpen = item.classList.contains('is-open');
+            document.querySelectorAll('.faq-item').forEach(function (i) {
+                i.classList.remove('is-open');
+                i.querySelector('.faq-question').setAttribute('aria-expanded', 'false');
+            });
+            if (!isOpen) {
+                item.classList.add('is-open');
+                btn.setAttribute('aria-expanded', 'true');
+            }
+        });
+    });
+    </script>
+
+</body>
+</html>
