@@ -168,6 +168,12 @@ Current trigger word:
 
 ---
 
+## Publishing
+
+GitHub Pages builds this repository from branch `main` with Jekyll on every push. There is no deployment workflow, and adding one would not change what is served — `deploy-pages` publishes nothing here. The published file set is decided by `exclude` in `_config.yml`, which keeps the deploy config, the tooling and the `landing/` copy out of the public site.
+
+---
+
 ## Agent Instructions
 
 When an AI agent needs to create a page in Tom Modern Design:
