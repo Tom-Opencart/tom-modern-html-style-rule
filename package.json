@@ -1,0 +1,9 @@
+{
+    "name": "tom-modern-html-style-rule",
+    "private": true,
+    "description": "HTML style rule and design system for LLMs and coding agents",
+    "scripts": {
+        "sync:css": "node scripts/sync-css.mjs",
+        "check:css": "node scripts/sync-css.mjs --check"
+    }
+}
