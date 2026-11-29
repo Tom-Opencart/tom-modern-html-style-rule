@@ -1,0 +1,10 @@
+# GitHub Pages serves this repo from branch main and runs Jekyll over the whole
+# tree, so anything not listed here ends up on the public site. Keep the site to
+# the site: the deployable copy, the Wrangler config and the tooling stay in the
+# repository only.
+exclude:
+  - landing
+  - deploy
+  - scripts
+  - package.json
+  - sites.manifest.json
